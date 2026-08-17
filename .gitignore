@@ -1,0 +1,15 @@
+# ===== 敏感文件：绝不提交 =====
+.env
+
+# ===== Python 缓存 =====
+__pycache__/
+*.pyc
+
+# ===== 临时文件 =====
+*.tmp
+_err.txt
+_out.txt
+
+# ===== IDE 配置 =====
+.vscode/
+.idea/
